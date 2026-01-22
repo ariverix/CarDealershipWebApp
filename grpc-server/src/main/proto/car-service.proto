@@ -1,0 +1,39 @@
+syntax = "proto3";
+
+option java_multiple_files = true;
+option java_package = "grpc.demo";
+option java_outer_classname = "CarServiceProto";
+
+service CarService {
+  rpc CreateCar(CreateCarRequest) returns (CreateCarResponse) {}
+  rpc GetCarDetails(GetCarDetailsRequest) returns (GetCarDetailsResponse) {}
+}
+
+message CarDetails {
+  string detail_id = 1;
+  string name = 2;
+  string description = 3;
+}
+
+message Car {
+  string car_id = 1;
+  string brand = 2;
+  string model = 3;
+}
+
+message CreateCarRequest {
+  string brand = 1;
+  string model = 2;
+}
+
+message CreateCarResponse {
+  Car car = 1;
+}
+
+message GetCarDetailsRequest {
+  string car_id = 1;
+}
+
+message GetCarDetailsResponse {
+  repeated CarDetails details = 1;
+}

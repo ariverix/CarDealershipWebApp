@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Центр уведомлений - Car Dealership</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background: #f4f4f9;
+            padding: 20px;
+        }
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        h2 { text-align: center; color: #333; }
+        #status {
+            text-align: center;
+            margin-bottom: 20px;
+            font-weight: bold;
+            color: #dc3545;
+        }
+        .notification {
+            padding: 15px;
+            margin-bottom: 10px;
+            border-left: 5px solid;
+            border-radius: 4px;
+            animation: slideIn 0.5s;
+        }
+        .verdict-GOOD {
+            background: #d4edda;
+            border-color: #28a745;
+            color: #155724;
+        }
+        .verdict-BAD {
+            background: #f8d7da;
+            border-color: #dc3545;
+            color: #721c24;
+        }
+        .verdict-AVERAGE {
+            background: #fff3cd;
+            border-color: #ffc107;
+            color: #856404;
+        }
+        @keyframes slideIn {
+            from { transform: translateX(100%); opacity: 0; }
+            to { transform: translateX(0); opacity: 1; }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <h2>Центр уведомлений</h2>
+    <div id="status">Отключено</div>
+    <div id="notifications-area"></div>
+</div>
+
+<script>
+    const statusDiv = document.getElementById('status');
+    const area = document.getElementById('notifications-area');
+    let socket;
+
+    function connect() {
+        socket = new WebSocket('ws://localhost:8083/ws/notifications');
+
+        socket.onopen = () => {
+            statusDiv.innerText = 'Подключено';
+            statusDiv.style.color = '#28a745';
+        };
+
+        socket.onmessage = (event) => {
+            try {
+                const data = JSON.parse(event.data);
+                console.log("Событие:", data);
+
+                if (data.type === 'CAR_RATING') {
+                    showCarRatingNotification(data);
+                }
+            } catch (e) {
+                console.log("Raw message:", event.data);
+            }
+        };
+
+        socket.onclose = () => {
+            statusDiv.innerText = 'Отключено. Переподключение...';
+            statusDiv.style.color = '#dc3545';
+            setTimeout(connect, 3000);
+        };
+
+        socket.onerror = (error) => {
+            console.error('WebSocket error:', error);
+        };
+    }
+
+    function showCarRatingNotification(data) {
+        const div = document.createElement('div');
+        div.className = `notification verdict-${data.verdict}`;
+        div.innerHTML = `
+            <strong>Car ID: ${data.carId}</strong><br>
+            Рейтинг: <b>${data.score}</b><br>
+            Вердикт: ${data.verdict}
+        `;
+        area.prepend(div);
+    }
+
+    connect();
+</script>
+</body>
+</html>

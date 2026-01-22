@@ -1,0 +1,6 @@
+org\example\notificationservice\handler\CarUpdateWebSocketHandler.class
+org\example\notificationservice\controller\NotificationController.class
+org\example\notificationservice\config\WebSocketConfig.class
+org\example\notificationservice\config\RabbitMQConfig.class
+org\example\notificationservice\listener\NotificationListener.class
+org\example\notificationservice\NotificationServiceApplication.class

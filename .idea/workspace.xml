@@ -1,0 +1,387 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="15c0d041-8fc1-475b-b10c-d09b3eb183ca" name="Changes" comment="finish">
+      <change beforePath="$PROJECT_DIR$/.idea/compiler.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/encodings.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/analytics-service/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/analytics-service/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/api-contract/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/api-contract/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/api-contract/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/api-contract/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/audit-service/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/audit-service/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/audit-service/lib/events-contract-0.0.1-SNAPSHOT.jar" beforeDir="false" afterPath="$PROJECT_DIR$/audit-service/lib/events-contract-0.0.1-SNAPSHOT.jar" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/audit-service/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/audit-service/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/cardealership-rest/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/cardealership-rest/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/cardealership-rest/lib/api-contract-0.0.1-SNAPSHOT.jar" beforeDir="false" afterPath="$PROJECT_DIR$/cardealership-rest/lib/api-contract-0.0.1-SNAPSHOT.jar" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/cardealership-rest/lib/events-contract-0.0.1-SNAPSHOT.jar" beforeDir="false" afterPath="$PROJECT_DIR$/cardealership-rest/lib/events-contract-0.0.1-SNAPSHOT.jar" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/cardealership-rest/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/cardealership-rest/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/events-contract/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/events-contract/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/events-contract/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/events-contract/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/grpc-client/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/grpc-client/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/grpc-server/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/grpc-server/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/notification-service/lib/events-contract-0.0.1-SNAPSHOT.jar" beforeDir="false" afterPath="$PROJECT_DIR$/notification-service/lib/events-contract-0.0.1-SNAPSHOT.jar" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/notification-service/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/notification-service/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/notification-service/src/main/java/org/example/notificationservice/handler/CarUpdateWebSocketHandler.java" beforeDir="false" afterPath="$PROJECT_DIR$/notification-service/src/main/java/org/example/notificationservice/handler/CarUpdateWebSocketHandler.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/statistics-service/lib/events-contract-0.0.1-SNAPSHOT.jar" beforeDir="false" afterPath="$PROJECT_DIR$/statistics-service/lib/events-contract-0.0.1-SNAPSHOT.jar" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/statistics-service/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/statistics-service/pom.xml" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+        <option value="AnnotationType" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+    <option name="RESET_MODE" value="HARD" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;ariverix&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/ariverix/CarDealershipWebApp.git&quot;,
+    &quot;accountId&quot;: &quot;4e19a09c-1ab4-4c4b-8be6-0eb00e10c95a&quot;
+  }
+}</component>
+  <component name="HighlightingSettingsPerFile">
+    <setting file="vcs://C:/Users/chern/IdeaProjects/CarDealershipWebApp/api-contract/.gitignore" root0="FORCE_HIGHLIGHTING" />
+    <setting file="vcs://C:/Users/chern/IdeaProjects/CarDealershipWebApp/cardealership-rest/src/main/java/org/example/cardealershiprest/CardealershipRestApplication.java" root0="FORCE_HIGHLIGHTING" />
+    <setting file="vcs://C:/Users/chern/IdeaProjects/CarDealershipWebApp/cardealership-rest/src/main/java/org/example/cardealershiprest/assemblers/EmployeeModelAssembler.java" root0="FORCE_HIGHLIGHTING" />
+  </component>
+  <component name="HttpClientEndpointsTabState">
+    <option name="cachedRequestData" value="&lt;CachedHttpClientTabRequests&gt;&#10;  &lt;entry key=&quot;583cdd5b85975786d228e87ea9084efc49509940&quot; value=&quot;###&amp;#10;DELETE http://localhost:8080/api/cars/{{id}}&quot; /&gt;&#10;&lt;/CachedHttpClientTabRequests&gt;" />
+  </component>
+  <component name="HttpClientOnboardingState">{
+  &quot;isOnboardingCommentShown&quot;: true
+}</component>
+  <component name="KubernetesApiPersistence">{}</component>
+  <component name="KubernetesApiProvider">{
+  &quot;isMigrated&quot;: true
+}</component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="ProblemsViewState">
+    <option name="autoscrollToSource" value="true" />
+    <option name="selectedTabId" value="CurrentFile" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 4
+}</component>
+  <component name="ProjectId" id="350FI8DYTsmeZ3dCWULuwoXH2Rq" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.AnalyticsServiceApplication.executor": "Run",
+    "Application.ApiContractApplication.executor": "Run",
+    "Application.AuditServiceApplication.executor": "Run",
+    "Application.BasketImpl.executor": "Run",
+    "Application.BasketTest.executor": "Run",
+    "Application.Demo.executor": "Run",
+    "Application.Main (1).executor": "Run",
+    "Application.Main (2).executor": "Run",
+    "Application.Main (3).executor": "Run",
+    "Application.Main (4).executor": "Run",
+    "Application.Main (5).executor": "Run",
+    "Application.Main.executor": "Run",
+    "Application.main.executor": "Run",
+    "Application.org.example.eventscontract.events.Demo.executor": "Run",
+    "Application.org.example.eventscontract.events.Main.executor": "Run",
+    "Docker.docker-compose.yml: Compose Deployment.executor": "Run",
+    "Maven.analytics-service [clean].executor": "Run",
+    "Maven.analytics-service [install].executor": "Run",
+    "Maven.api-contract [clean].executor": "Run",
+    "Maven.api-contract [install].executor": "Run",
+    "Maven.audit-service [clean].executor": "Run",
+    "Maven.audit-service [install].executor": "Run",
+    "Maven.cardealership-rest [clean].executor": "Run",
+    "Maven.cardealership-rest [install].executor": "Run",
+    "Maven.events-contract [clean].executor": "Run",
+    "Maven.events-contract [install].executor": "Run",
+    "Maven.events-contract [verify].executor": "Run",
+    "Maven.notification-service [clean].executor": "Run",
+    "Maven.notification-service [install].executor": "Run",
+    "Maven.statistics-service [clean].executor": "Run",
+    "Maven.statistics-service [install].executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RequestMappingsPanelOrder0": "0",
+    "RequestMappingsPanelOrder1": "1",
+    "RequestMappingsPanelWidth0": "75",
+    "RequestMappingsPanelWidth1": "75",
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "Spring Boot.AnalyticsServiceApplication.executor": "Run",
+    "Spring Boot.ApiContractApplication.executor": "Run",
+    "Spring Boot.AuditServiceApplication.executor": "Run",
+    "Spring Boot.CardealershipRestApplication.executor": "Run",
+    "Spring Boot.NotificationServiceApplication.executor": "Run",
+    "Spring Boot.StatisticsServiceApplication.executor": "Run",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultAutoModeForALLUsers.v1": "true",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "git-widget-placeholder": "main",
+    "ignore.virus.scanning.warn.message": "true",
+    "junie.onboarding.icon.badge.shown": "true",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Users/chern/IdeaProjects/CarDealershipWebApp/statistics-service/lib",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "onboarding.tips.debug.path": "C:/Users/chern/IdeaProjects/CarDealershipWebApp/src/main/java/org/example/Main.java",
+    "project.structure.last.edited": "Project",
+    "project.structure.proportion": "0.15",
+    "project.structure.side.proportion": "0.30574712",
+    "run.configurations.included.in.services": "true",
+    "settings.editor.selected.configurable": "project.propVCSSupport.DirectoryMappings",
+    "to.speed.mode.migration.done": "true",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CreateClassDialog.RecentsKey">
+      <recent name="javax.annotation" />
+    </key>
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\chern\IdeaProjects\CarDealershipWebApp\statistics-service\lib" />
+      <recent name="C:\Users\chern\IdeaProjects\CarDealershipWebApp\notification-service\lib" />
+      <recent name="C:\Users\chern\IdeaProjects\CarDealershipWebApp\audit-service\lib" />
+      <recent name="C:\Users\chern\IdeaProjects\CarDealershipWebApp\cardealership-rest\lib" />
+      <recent name="C:\Users\chern\IdeaProjects\CarDealershipWebApp\audit-service\src\main\java\org\example\auditservice\config" />
+    </key>
+    <key name="CopyClassDialog.RECENTS_KEY">
+      <recent name="org.example.eventscontract.events" />
+    </key>
+  </component>
+  <component name="RunDashboard">
+    <option name="configurationTypes">
+      <set>
+        <option value="KtorApplicationConfigurationType" />
+        <option value="MicronautRunConfigurationType" />
+        <option value="QuarkusRunConfigurationType" />
+        <option value="SpringBootApplicationConfigurationType" />
+      </set>
+    </option>
+    <option name="configurationStatuses">
+      <map>
+        <entry key="SpringBootApplicationConfigurationType">
+          <value>
+            <map>
+              <entry key="AnalyticsServiceApplication" value="FAILED" />
+              <entry key="ApiContractApplication" value="FAILED" />
+              <entry key="AuditServiceApplication" value="FAILED" />
+              <entry key="CardealershipRestApplication" value="FAILED" />
+              <entry key="NotificationServiceApplication" value="FAILED" />
+              <entry key="StatisticsServiceApplication" value="STOPPED" />
+            </map>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="RunManager" selected="Spring Boot.CardealershipRestApplication">
+    <configuration name="AuditServiceApplication" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="org.example.auditservice.AuditServiceApplication" />
+      <module name="audit-service" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="org.example.auditservice.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="AnalyticsServiceApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" temporary="true" nameIsGenerated="true">
+      <module name="analytics-service" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="grpc.demo.AnalyticsServiceApplication" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="grpc.demo.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="ApiContractApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="api-contract" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="org.example.apicontract.ApiContractApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="AuditServiceApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="audit-service" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="org.example.auditservice.AuditServiceApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="CardealershipRestApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="cardealership-rest" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="org.example.cardealershiprest.CardealershipRestApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="CardealershipRestApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="cardealership-rest" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="org.example.cardealershiprest.CardealershipRestApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="NotificationServiceApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="notification-service" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="org.example.notificationservice.NotificationServiceApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="StatisticsServiceApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="statistics-service" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="org.example.statisticsservice.StatisticsServiceApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration default="true" type="docker-deploy" factoryName="docker-compose.yml" temporary="true">
+      <deployment type="docker-compose.yml">
+        <settings />
+      </deployment>
+      <method v="2" />
+    </configuration>
+    <configuration name="docker-compose.yml: Compose Deployment" type="docker-deploy" factoryName="docker-compose.yml" temporary="true" server-name="Docker">
+      <deployment type="docker-compose.yml">
+        <settings>
+          <option name="sourceFilePath" value="docker-compose.yml" />
+        </settings>
+      </deployment>
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Spring Boot.AnalyticsServiceApplication" />
+        <item itemvalue="Application.AuditServiceApplication" />
+        <item itemvalue="Docker.docker-compose.yml: Compose Deployment" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-26cb7f24e5b0-intellij.indexing.shared.core-IU-253.29346.240" />
+        <option value="bundled-js-predefined-d6986cc7102b-9b0f141eb926-JavaScript-IU-253.29346.240" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="15c0d041-8fc1-475b-b10c-d09b3eb183ca" name="Changes" comment="" />
+      <created>1762239001723</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1762239001723</updated>
+      <workItem from="1762239003431" duration="4340000" />
+      <workItem from="1762243374857" duration="3000" />
+      <workItem from="1762274684085" duration="2355000" />
+      <workItem from="1762432324507" duration="271000" />
+      <workItem from="1762503049023" duration="7764000" />
+      <workItem from="1762765705633" duration="2744000" />
+      <workItem from="1763289552324" duration="157000" />
+      <workItem from="1763311066136" duration="3499000" />
+      <workItem from="1763360211562" duration="1066000" />
+      <workItem from="1763636877430" duration="1114000" />
+      <workItem from="1763647637947" duration="2684000" />
+      <workItem from="1763651270498" duration="838000" />
+      <workItem from="1763722440146" duration="10000" />
+      <workItem from="1764079665430" duration="422000" />
+      <workItem from="1764080224491" duration="3215000" />
+      <workItem from="1764153539378" duration="896000" />
+      <workItem from="1764171403259" duration="47000" />
+      <workItem from="1764172967019" duration="5000" />
+      <workItem from="1764173540962" duration="811000" />
+      <workItem from="1764675733940" duration="137000" />
+      <workItem from="1765278320885" duration="442000" />
+      <workItem from="1765453635148" duration="82000" />
+      <workItem from="1765461772997" duration="11000" />
+      <workItem from="1765466179082" duration="125000" />
+      <workItem from="1765468098020" duration="10000" />
+      <workItem from="1765470322281" duration="7000" />
+      <workItem from="1768411463801" duration="1495000" />
+      <workItem from="1768467004925" duration="432000" />
+      <workItem from="1768467459926" duration="262000" />
+      <workItem from="1768467867917" duration="4039000" />
+      <workItem from="1768571771755" duration="6724000" />
+      <workItem from="1768626503163" duration="8379000" />
+      <workItem from="1768844171360" duration="4729000" />
+      <workItem from="1768857651016" duration="1931000" />
+      <workItem from="1768884683869" duration="10175000" />
+      <workItem from="1769060692392" duration="46000" />
+    </task>
+    <task id="LOCAL-00001" summary="fixing errors">
+      <option name="closed" value="true" />
+      <created>1762277006569</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1762277006569</updated>
+    </task>
+    <task id="LOCAL-00002" summary="finish">
+      <option name="closed" value="true" />
+      <created>1768844431748</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1768844431748</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <ignored-roots>
+      <path value="$PROJECT_DIR$" />
+    </ignored-roots>
+    <MESSAGE value="fixing errors" />
+    <MESSAGE value="finish" />
+    <option name="LAST_COMMIT_MESSAGE" value="finish" />
+  </component>
+</project>
